@@ -1,6 +1,6 @@
 ---
-extracted: 2026-05-28
-version: 2.1.153
+extracted: 2026-05-29
+version: 2.1.156
 build-time: unknown
 prompt-hash: e3b0c44298fc1c14
 ---
@@ -8,7 +8,7 @@ prompt-hash: e3b0c44298fc1c14
 
 # Claude Code System Prompt
 
-> Extracted from binary `2.1.153` (build: `None`)
+> Extracted from binary `2.1.156` (build: `None`)
 
 > Prompt hash: `e3b0c44298fc1c14`
 
