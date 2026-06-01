@@ -2,6 +2,22 @@
 
 ---
 
+## v2.1.159 — 2026-06-01
+
+**Commit:** `315435e`
+**Build time:** `unknown`
+**Prompt hash:** `e3b0c44298fc1c14` (was: `62b59327c359d567`)
+
+### Summary
+Extraction ran and detected a major change, but output appears truncated. Most previously captured prompt sections were removed and only a short scaffold remained.
+
+### Key changes
+- `claude-code/system-prompt.md` collapsed from full multi-section content to a very short output.
+- `claude-code/plugins.md` metadata bumped to v2.1.159 (plugin count remains 0).
+- Snapshot created under `claude-code/versions/2.1.159/`.
+
+---
+
 ## v2.1.86 — 2026-03-27
 
 **Prompt hash:** `1258ff383e073bc9` (was: `852c4b5d81f2a66f`)
